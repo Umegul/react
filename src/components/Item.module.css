@@ -1,0 +1,16 @@
+
+.Buy{
+    width: 50px;
+    height: 45px;
+  
+    border: 1px solid rgb(59, 54, 48);
+    color: white;
+    background-color: rgb(25, 127, 127);
+   
+
+}
+.itemRow{
+    display: flex;
+    justify-content: space-between;
+  
+}
